@@ -17,12 +17,12 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/...)
 #### Nome: 
-#### Lider Atual: Nome [login_githb](https://github.com/[login])
+#### Lider Atual: Pedro Gonçalves [login_github](https://github.com/pedronetopgn)
 #### Membros:
-* [nome]- [login_gihub](https://github.com/[login])
-* [nome]- [login_gihub](https://github.com/[login])
-* [nome]- [login_gihub](https://github.com/[login])
-* [nome]- [login_gihub](https://github.com/[login])
+* [Gabriel Menezes]- [login_gihub](https://github.com/gmoreiraa)
+* [Krisna Calixto]- [login_gihub](https://github.com/kr1sna)
+* [Pedro Gonçalves]- [login_gihub](https://github.com/pedronetopgn)
+* [Vitor Rafael]- [login_gihub](https://github.com/Mrpinabutter)
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/...)
 #### Nome: 
