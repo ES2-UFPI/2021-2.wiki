@@ -48,7 +48,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: Ecoleta
 #### Lider Atual: Filipe Sampaio [login_githb](https://github.com/filipeas)
 #### Membros:
-* [Carlos Meneses]- [login_gihub](https://github.com/[login])
+* [Carlos Meneses]- [login_gihub](https://github.com/DevUnusual)
 * [Filipe Sampaio]- [login_gihub](https://github.com/filipeas)
 * [Leonidas Pereira]- [login_gihub](https://github.com/[login])
 * [Pedro Marques]- [login_gihub](https://github.com/[login])
