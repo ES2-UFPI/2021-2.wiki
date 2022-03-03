@@ -52,4 +52,4 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [Filipe Sampaio]- [login_gihub](https://github.com/filipeas)
 * [Leonidas Pereira]- [login_gihub](https://github.com/[login])
 * [Pedro Marques]- [login_gihub](https://github.com/[login])
-* [Alan Evangelista]- [login_gihub](https://github.com/[login])
+* [Alan Evangelista]- [login_gihub](https://github.com/alanevangelista)
