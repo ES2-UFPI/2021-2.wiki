@@ -46,7 +46,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: Fashion Shop
 #### Lider Atual: Guilherme Santos [login_githb](https://github.com/guisantosfr)
 #### Membros:
-* Mateus Ribeiro- [login_gihub](https://github.com/mtsrib)
+* Mateus Ribeiro - [login_gihub](https://github.com/mtsrib)
 * Emanuel Cascone - [login_gihub](https://github.com/jecrs687)
 * Kevin Keise - [login_gihub](https://github.com/KevinKeise)
 * Guilherme Santos - [login_gihub](https://github.com/guisantosfr)
