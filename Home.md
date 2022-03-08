@@ -33,7 +33,6 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [nome]- [login_gihub](https://github.com/[login])
 * [nome]- [login_gihub](https://github.com/[login])
 
-
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/...)
 #### Nome: 
 #### Lider Atual: Nome [login_githb](https://github.com/[login])
@@ -43,6 +42,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [nome]- [login_gihub](https://github.com/[login])
 * [nome]- [login_gihub](https://github.com/[login])
 
+## EQUIPE 5 - (https://github.com/ES2-UFPI/...)
+#### Nome: Fashion Shop
+#### Lider Atual: Guilherme Santos [login_githb](https://github.com/guisantosfr)
+#### Membros:
+* Mateus Ribeiro- [login_gihub](https://github.com/mtsrib)
+* Emanuel Cascone - [login_gihub](https://github.com/jecrs687)
+* Kevin Keise - [login_gihub](https://github.com/KevinKeise)
+* Guilherme Santos - [login_gihub](https://github.com/guisantosfr)
 
 ## EQUIPE 8 - (https://github.com/ES2-UFPI/...)
 #### Nome: Ecoleta
