@@ -7,13 +7,12 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 # Times de Desenvolvimento. 
 
 ## EQUIPE 1 - (https://github.com/ES2-UFPI/...)
-#### Nome: 
-#### Lider Atual: Nome [login_githb](https://github.com/[login])
+#### Nome: Troca-Livros
+#### Líder Atual: João Victor Santos Andrade [login_githb](https://github.com/VictorAndradeXD)
 #### Membros:
-* [nome]- [login_gihub](https://github.com/[login])
-* [nome]- [login_gihub](https://github.com/[login])
-* [nome]- [login_gihub](https://github.com/[login])
-* [nome]- [login_gihub](https://github.com/[login])
+* [João Victor Santos Andrade]- [login_gihub](https://github.com/VictorAndradeXD)
+* [Matheus Vinicius Linhares Lemos de Oliveira]- [login_gihub](https://github.com/Node-23)
+* [Gabriel Rodrigues de Sousa]- [login_gihub](https://github.com/meloneng)
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/...)
 #### Nome: CookBook
