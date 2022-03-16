@@ -37,7 +37,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Lider Atual: Nome [login_githb](https://github.com/[login])
 #### Membros:
 * [nome]- [login_gihub](https://github.com/[login])
-* [nome]- [login_gihub](https://github.com/[login])
+* Isaac Ramos - [login_gihub](https://github.com/IsaacRamos1)
 * [nome]- [login_gihub](https://github.com/[login])
 * [nome]- [login_gihub](https://github.com/[login])
 
