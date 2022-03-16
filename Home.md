@@ -36,7 +36,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: Propiis
 #### Lider Atual: Tiago Rocha [login_githb]https://github.com/TiagoTR
 #### Membros:
-* Kauan Vaz - [login_gihub]https://github.com/kauanvaz
+* Kauan Vaz - [login_gihub](https://github.com/kauanvaz)
 * Isaac Ramos - [login_gihub](https://github.com/IsaacRamos1)
 * Tiago Rocha - [login_gihub](https://github.com/TiagoTR)
 * Samuel Silvstre - [login_gihub](https://github.com/SamuelSilvestre2000)
