@@ -34,12 +34,12 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/...)
 #### Nome: Propiis
-#### Lider Atual: Tiago [login_githb](https://github.com/[login])
+#### Lider Atual: Tiago Rocha [login_githb]https://github.com/TiagoTR
 #### Membros:
 * Kauan Vaz - [login_gihub]https://github.com/kauanvaz
 * Isaac Ramos - [login_gihub](https://github.com/IsaacRamos1)
-* [nome]- [login_gihub](https://github.com/[login])
-* [nome]- [login_gihub](https://github.com/[login])
+* Tiago Rocha - [login_gihub](https://github.com/TiagoTR)
+* Samuel Silvstre - [login_gihub](https://github.com/SamuelSilvestre2000)
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/...)
 #### Nome: Fashion Shop
