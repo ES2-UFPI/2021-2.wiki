@@ -32,7 +32,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [nome]- [login_gihub](https://github.com/[login])
 * [nome]- [login_gihub](https://github.com/[login])
 
-## EQUIPE 4 - (https://github.com/ES2-UFPI/...)
+## EQUIPE 4 - (https://github.com/ES2-UFPI/Propiis)
 #### Nome: Propiis
 #### Lider Atual: Tiago Rocha [login_githb](https://github.com/TiagoTR)
 #### Membros:
