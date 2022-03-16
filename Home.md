@@ -33,10 +33,10 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [nome]- [login_gihub](https://github.com/[login])
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/...)
-#### Nome: 
-#### Lider Atual: Nome [login_githb](https://github.com/[login])
+#### Nome: Propiis
+#### Lider Atual: Tiago [login_githb](https://github.com/[login])
 #### Membros:
-* [nome]- [login_gihub](https://github.com/[login])
+* Kauan Vaz - [login_gihub]https://github.com/kauanvaz
 * Isaac Ramos - [login_gihub](https://github.com/IsaacRamos1)
 * [nome]- [login_gihub](https://github.com/[login])
 * [nome]- [login_gihub](https://github.com/[login])
