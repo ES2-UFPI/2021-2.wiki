@@ -14,7 +14,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [Matheus Vinicius Linhares Lemos de Oliveira]- [login_gihub](https://github.com/Node-23)
 * [Gabriel Rodrigues de Sousa]- [login_gihub](https://github.com/meloneng)
 
-## EQUIPE 2 - (https://github.com/ES2-UFPI/...)
+## EQUIPE 2 - (https://github.com/ES2-UFPI/CookBook)
 #### Nome: CookBook
 #### Lider Atual: Pedro Gonçalves [login_github](https://github.com/pedronetopgn)
 #### Membros:
