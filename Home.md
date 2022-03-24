@@ -42,7 +42,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Tiago Rocha - [login_gihub](https://github.com/TiagoTR)
 * Samuel Silvstre - [login_gihub](https://github.com/SamuelSilvestre2000)
 
-## EQUIPE 5 - (https://github.com/ES2-UFPI/...)
+## EQUIPE 5 - (https://github.com/ES2-UFPI/Fashion-Shop)
 #### Nome: Fashion Shop
 #### Lider Atual: Guilherme Santos [login_githb](https://github.com/guisantosfr)
 #### Membros:
