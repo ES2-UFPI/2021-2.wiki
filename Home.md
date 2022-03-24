@@ -16,7 +16,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/CookBook)
 #### Nome: CookBook
-#### Lider Atual: Pedro Gonçalves [login_github](https://github.com/pedronetopgn)
+#### Lider Atual: Pedro Gonçalves [pedronetopgn](https://github.com/pedronetopgn)
 #### Membros:
 * Gabriel Menezes - [gmoreiraa](https://github.com/gmoreiraa)
 * Krisna Calixto - [kr1sna](https://github.com/kr1sna)
