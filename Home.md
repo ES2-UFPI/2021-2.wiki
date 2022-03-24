@@ -53,10 +53,10 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 8 - (https://github.com/ES2-UFPI/ecoleta)
 #### Nome: Ecoleta
-#### Lider Atual: Filipe Sampaio [login_githb](https://github.com/filipeas)
+#### Lider Atual: Filipe Sampaio [filipeas](https://github.com/filipeas)
 #### Membros:
-* [Carlos Meneses]- [login_gihub](https://github.com/DevUnusual)
-* [Filipe Sampaio]- [login_gihub](https://github.com/filipeas)
-* [Leonidas Pereira]- [login_gihub](https://github.com/leonidasabreu16)
-* [Pedro Marques]- [login_gihub](https://github.com/pedromarquex)
-* [Alan Evangelista]- [login_gihub](https://github.com/alanevangelista)
+* [Carlos Meneses]- [DevUnusual](https://github.com/DevUnusual)
+* [Filipe Sampaio]- [filipeas](https://github.com/filipeas)
+* [Leonidas Pereira]- [leonidasabreu16](https://github.com/leonidasabreu16)
+* [Pedro Marques]- [pedromarquex](https://github.com/pedromarquex)
+* [Alan Evangelista]- [alanevangelista](https://github.com/alanevangelista)
