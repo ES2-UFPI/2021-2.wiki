@@ -57,6 +57,6 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Membros:
 * [Carlos Meneses]- [login_gihub](https://github.com/DevUnusual)
 * [Filipe Sampaio]- [login_gihub](https://github.com/filipeas)
-* [Leonidas Pereira]- [login_gihub](https://github.com/[login])
+* [Leonidas Pereira]- [login_gihub](https://github.com/leonidasabreu16)
 * [Pedro Marques]- [login_gihub](https://github.com/pedromarquex)
 * [Alan Evangelista]- [login_gihub](https://github.com/alanevangelista)
