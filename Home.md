@@ -51,6 +51,15 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Kevin Keise - [KevinKeise](https://github.com/KevinKeise)
 * Guilherme Santos - [guisantosfr](https://github.com/guisantosfr)
 
+## EQUIPE 7 - (https://github.com/ES2-UFPI/HomeTech)
+#### Nome: HomeTech
+#### Lider Atual: Thales Abdon [ThalesAbdon](https://github.com/ThalesAbdon)
+#### Membros:
+* Jardiel Silva - [Jardielson-s](https://github.com/Jardielson-s)
+* Mikael da silva Lopes - [repplayy](https://github.com/repplayy)
+* Thales Abdon - [ThalesAbdon](https://github.com/ThalesAbdon)
+
+
 ## EQUIPE 8 - (https://github.com/ES2-UFPI/ecoleta)
 #### Nome: Ecoleta
 #### Lider Atual: Filipe Sampaio [filipeas](https://github.com/filipeas)
