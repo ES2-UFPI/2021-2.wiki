@@ -44,12 +44,12 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/Fashion-Shop)
 #### Nome: Fashion Shop
-#### Lider Atual: Guilherme Santos [guisantosfr](https://github.com/guisantosfr)
+#### Lider Atual: Francisco Guilherme [guisantosfr](https://github.com/guisantosfr)
 #### Membros:
-* Mateus Ribeiro - [mtsrib](https://github.com/mtsrib)
 * Emanuel Cascone - [jecrs687](https://github.com/jecrs687)
+* Francisco Guilherme - [guisantosfr](https://github.com/guisantosfr)
 * Kevin Keise - [KevinKeise](https://github.com/KevinKeise)
-* Guilherme Santos - [guisantosfr](https://github.com/guisantosfr)
+* Mateus Ribeiro - [mtsrib](https://github.com/mtsrib)
 
 ## EQUIPE 7 - (https://github.com/ES2-UFPI/HomeTech)
 #### Nome: HomeTech
