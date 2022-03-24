@@ -55,7 +55,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: HomeTech
 #### Lider Atual: Thales Abdon [ThalesAbdon](https://github.com/ThalesAbdon)
 #### Membros:
-* Jardiel Silva - [Jardielson-s](https://github.com/Jardielson-s)
+* Jardielson Silva - [Jardielson-s](https://github.com/Jardielson-s)
 * Mikael da silva Lopes - [repplayy](https://github.com/repplayy)
 * Thales Abdon - [ThalesAbdon](https://github.com/ThalesAbdon)
 
