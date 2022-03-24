@@ -44,12 +44,12 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/Fashion-Shop)
 #### Nome: Fashion Shop
-#### Lider Atual: Guilherme Santos [login_githb](https://github.com/guisantosfr)
+#### Lider Atual: Guilherme Santos [guisantosfr](https://github.com/guisantosfr)
 #### Membros:
-* Mateus Ribeiro - [login_gihub](https://github.com/mtsrib)
-* Emanuel Cascone - [login_gihub](https://github.com/jecrs687)
-* Kevin Keise - [login_gihub](https://github.com/KevinKeise)
-* Guilherme Santos - [login_gihub](https://github.com/guisantosfr)
+* Mateus Ribeiro - [mtsrib](https://github.com/mtsrib)
+* Emanuel Cascone - [jecrs687](https://github.com/jecrs687)
+* Kevin Keise - [KevinKeise](https://github.com/KevinKeise)
+* Guilherme Santos - [guisantosfr](https://github.com/guisantosfr)
 
 ## EQUIPE 8 - (https://github.com/ES2-UFPI/ecoleta)
 #### Nome: Ecoleta
