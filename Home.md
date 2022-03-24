@@ -51,7 +51,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Kevin Keise - [login_gihub](https://github.com/KevinKeise)
 * Guilherme Santos - [login_gihub](https://github.com/guisantosfr)
 
-## EQUIPE 8 - (https://github.com/ES2-UFPI/...)
+## EQUIPE 8 - (https://github.com/ES2-UFPI/ecoleta)
 #### Nome: Ecoleta
 #### Lider Atual: Filipe Sampaio [login_githb](https://github.com/filipeas)
 #### Membros:
