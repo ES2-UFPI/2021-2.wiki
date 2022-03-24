@@ -23,14 +23,15 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Pedro Gonçalves - [login_github](https://github.com/pedronetopgn)
 * Vitor Rafael - [login_github](https://github.com/Mrpinabutter)
 
-## EQUIPE 3 - (https://github.com/ES2-UFPI/...)
-#### Nome: 
-#### Lider Atual: Nome [login_githb](https://github.com/[login])
+## EQUIPE 6 - (https://github.com/ES2-UFPI/AppCut)
+#### Nome: AppCut
+#### Lider Atual: Lucas Matheus [login_githb](https://github.com/lucasmatheus001)
+
 #### Membros:
-* [nome]- [login_gihub](https://github.com/[login])
-* [nome]- [login_gihub](https://github.com/[login])
-* [nome]- [login_gihub](https://github.com/[login])
-* [nome]- [login_gihub](https://github.com/[login])
+* Lucas Matheus - [login_github](https://github.com/lucasmatheus001)
+* Iarhel Andrade - [login_github](https://github.com/iarhel)
+* Alison Luiz - [login_github](https://github.com/louzeiroalison)
+* Daniel Evani - [login_github](https://github.com/darkwhatchd)
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/Propiis)
 #### Nome: Propiis
