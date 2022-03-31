@@ -6,7 +6,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 # Times de Desenvolvimento. 
 
-## EQUIPE 1 - (https://github.com/ES2-UFPI/...)
+## EQUIPE 1 - (https://github.com/ES2-UFPI/Troca-Livros)
 #### Nome: Troca-Livros
 #### Líder Atual: João Victor Santos Andrade [login_githb](https://github.com/VictorAndradeXD)
 #### Membros:
