@@ -62,7 +62,8 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 8 - (https://github.com/ES2-UFPI/ecoleta)
 #### Nome: Ecoleta
-#### Lider Atual: Filipe Sampaio [filipeas](https://github.com/filipeas)
+#### Líder sprint #1: Filipe Sampaio [filipeas](https://github.com/filipeas)
+#### Lider Atual: A definir
 #### Membros:
 * [Carlos Meneses]- [DevUnusual](https://github.com/DevUnusual)
 * [Filipe Sampaio]- [filipeas](https://github.com/filipeas)
