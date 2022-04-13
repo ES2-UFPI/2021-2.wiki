@@ -35,7 +35,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/Propiis)
 #### Nome: Propiis
-#### Lider Atual: Tiago Rocha [login_githb](https://github.com/TiagoTR)
+#### Lider Atual: Kauan Vaz - [login_gihub](https://github.com/kauanvaz)
 #### Membros:
 * Kauan Vaz - [login_gihub](https://github.com/kauanvaz)
 * Isaac Ramos - [login_gihub](https://github.com/IsaacRamos1)
